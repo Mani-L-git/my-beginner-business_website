@@ -1,0 +1,106 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    width: 100vw;
+    height: 100vh;
+    overflow-y: hidden;
+      overflow-x: hidden;
+}
+
+/* HEADER — full width */
+header {
+    background-color: rgb(219, 210, 199);
+    width: 100vw;
+    height: 10vh;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 5vw;
+}
+
+.one {
+    font-size: 3vw;
+    font-weight: 900;
+}
+
+ul {
+    display: flex;
+    gap: 3vw;
+    list-style: none;
+    font-size: 1.3vw;
+    padding: 0;
+    margin-right: 15vh;
+}
+
+/* TOP BANNER — full width, fixed height */
+.two {
+    background-color: rgb(219, 210, 199);
+    width: 100vw;
+    height: 30vh;
+    padding: 5vh 10vw;
+}
+
+input {
+    width: 20vw;
+    height: 7vh;
+    border: 2px solid orangered;
+    font-size: 1.2vw;
+    padding-left: 10px;
+}
+
+.six {
+    width: 7vw;
+    height: 7vh;
+    font-size: 1.3vw;
+    background-color: orangered;
+    border-radius: 50%;
+    border: none;
+    color: white;
+}
+
+/* MAIN SECTION — uses 60vh remaining */
+.middle {
+    width: 100vw;
+    height: 60vh;
+    background-color: lightseagreen;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    
+    
+}
+
+.box {
+    width: 40vw;
+    margin-left: 11vw;
+    margin-bottom: 15vh;
+}
+
+.three {
+    font-size: 3vw;
+}
+
+p {
+    font-size: 1.3vw;
+}
+
+.four {
+    width: 7vw;
+    height: 7vh;
+    font-size: 1.3vw;
+    background-color: orangered;
+    border-radius: 50%;
+    border: none;
+    color: white;
+}
+
+.i img {
+    width: 28vw;
+    height: 55vh;
+
+    object-fit: contain;
+}
+.i{
+    margin-right: 10vw;
+
+}
